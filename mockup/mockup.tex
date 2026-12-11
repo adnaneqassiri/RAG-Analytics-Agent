@@ -1,0 +1,99 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{pdflscape}
+
+\geometry{margin=1.5cm}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\begin{document}
+
+% ==========================================
+% PAGE 1 -- PROJECT OVERVIEW AND ARCHITECTURE
+% ==========================================
+
+\begin{landscape}
+
+\begin{center}
+    {\LARGE\textbf{AI Analytics Agent}}\\[0.2cm]
+    {\large Generative AI \& Agentic Workflow Automation}\\[0.15cm]
+    Adnane Qassiri
+\end{center}
+
+
+\vspace{0.3cm}
+
+\textbf{Project Overview}
+
+An AI-powered data analytics agent that enables users
+to interact with PostgreSQL databases through natural
+language. The system generates, validates and executes
+SQL queries, retrieves business context through RAG,
+and analyzes the results.
+
+The agentic workflow is orchestrated using LangGraph,
+with tool calling and reflection mechanisms to improve
+the relevance and reliability of responses.
+
+\textbf{Technologies:}
+Python, LangGraph, LLMs, RAG, PostgreSQL,
+pgvector, FastAPI, Docker, AWS and GitHub Actions.
+
+\textbf{GitHub:}
+\href{https://github.com/adnaneqassiri/RAG-Analytics-Agent}
+{github.com/adnaneqassiri/RAG-Analytics-Agent}
+
+\vspace{0.2cm}
+
+\begin{center}
+
+    \includegraphics[
+        width=\linewidth,
+        height=10.5cm,
+        keepaspectratio
+    ]{architecture.pdf}
+
+    \smallskip
+
+    {\small Figure 1: Agentic workflow and system architecture,
+    including planned components.}
+
+\end{center}
+
+\end{landscape}
+
+% ==========================================
+% PAGE 2 -- APPLICATION DEMONSTRATION
+% ==========================================
+
+\begin{center}
+
+    {\LARGE\textbf{Application Demonstration}}
+
+    \vspace{0.3cm}
+
+    \includegraphics[
+        width=\linewidth,
+        height=23.5cm,
+        keepaspectratio
+    ]{demo.png}
+
+    \vspace{0.2cm}
+
+    {\small Figure 2: Functional prototype demonstrating
+    natural language queries, SQL execution and
+    automated data analysis.}
+
+\end{center}
+
+\end{document}
