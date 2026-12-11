@@ -6,16 +6,13 @@ An AI assistant for asking questions about sample e-commerce data. It uses an LL
 
 This is a local prototype with a Streamlit chat interface and a FastAPI backend. The API creates sessions, answers questions, and retrieves conversation history from PostgreSQL.
 
-## Interface preview
+Follow the [local setup guide](#run-locally) to try the project.
 
-The Streamlit chat shows questions in French and English about sample e-commerce data. Expand a response’s SQL section to inspect the generated query and its result.
+## Project demo
 
-<details>
-<summary>View the full interface screenshot</summary>
+This Streamlit demo shows a sales conversation in French and English. The expanded panels display the SQL queries the agent generated and the results returned by PostgreSQL.
 
 ![Analytics Agent chat with French and English questions, sales analysis, and expanded SQL results](docs/images/analytics-agent-streamlit.png)
-
-</details>
 
 ## Highlights
 
