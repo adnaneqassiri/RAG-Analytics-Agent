@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.31)  11 DEC 2026 22:01
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (TeX Live 2025/Debian) (preloaded format=pdflatex 2026.10.31)  11 DEC 2026 22:16
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -372,13 +372,13 @@ Package pdftex.def Info: architecture.pdf  used on input line 64.
  [1
 
 
-{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ec.enc} <./architecture.pdf>] [2]
-<demo.png, id=21, 2153.04375pt x 5735.4275pt>
+{/var/lib/texmf/fonts/map/pdftex/updmap/pdftex.map}{/usr/share/texmf/fonts/enc/dvips/lm/lm-ec.enc} <./architecture.pdf>]
+<demo.png, id=17, 2153.04375pt x 5735.4275pt>
 File: demo.png Graphic file (type png)
 <use demo.png>
 Package pdftex.def Info: demo.png  used on input line 89.
 (pdftex.def)             Requested size: 250.99509pt x 668.61815pt.
- [3
+ [2
 
  <./demo.png (PNG copy)>] (./mockup.aux)
  ***********
@@ -389,18 +389,18 @@ Package rerunfilecheck Info: File `mockup.out' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 12194 strings out of 467533
- 196195 string characters out of 5422137
+ 12193 strings out of 467533
+ 196189 string characters out of 5422137
  660717 words of memory out of 5000000
  40956 multiletter control sequences out of 15000+600000
  648049 words of font info for 62 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,5n,79p,1047b,596s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,5n,79p,1047b,515s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/share/texmf/fonts/type1/public/lm/lmbx10.pfb></usr/share/texmf/fonts/type1/public/lm/lmbx12.pfb></usr/share/texmf/fonts/type1/public/lm/lmr10.pfb></usr/share/texmf/fonts/type1/public/lm/lmr12.pfb>
-Output written on mockup.pdf (3 pages, 1891326 bytes).
+Output written on mockup.pdf (2 pages, 1891064 bytes).
 PDF statistics:
- 47 PDF objects out of 1000 (max. 8388607)
- 30 compressed objects within 1 object stream
- 4 named destinations out of 1000 (max. 500000)
+ 43 PDF objects out of 1000 (max. 8388607)
+ 27 compressed objects within 1 object stream
+ 3 named destinations out of 1000 (max. 500000)
  12299 words of extra memory for PDF output out of 14400 (max. 10000000)
 

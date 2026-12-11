@@ -1,7 +1,7 @@
 # Fdb version 4
-["pdflatex"] 1797026486.72794 "/home/adnane/Desktop/Analytics-agent/mockup/mockup.tex" "mockup.pdf" "mockup" 1797026487.06508 0
+["pdflatex"] 1797027396.99184 "/home/adnane/Desktop/Analytics-agent/mockup/mockup.tex" "mockup.pdf" "mockup" 1797027397.33489 0
   "/etc/texmf/web2c/texmf.cnf" 1793487229.5949 475 c0e671620eb5563b2130f56340a5fde8 ""
-  "/home/adnane/Desktop/Analytics-agent/mockup/mockup.tex" 1797026486.28475 2195 4efac05d720e3328d1e84a4ca69a1ebb ""
+  "/home/adnane/Desktop/Analytics-agent/mockup/mockup.tex" 1797027396.49946 2193 38d1884ca42e0e9b85d16c06a9ea0a08 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/jknappen/ec/ecrm1095.tfm" 1136768653 3584 929cdff2b7a8c11bd4d49fd68cb0ae70 ""
   "/usr/share/texlive/texmf-dist/fonts/tfm/public/cm/cmr10.tfm" 1136768653 1296 45809c5a464d5f32c8f98ba97c1bb47f ""
@@ -75,9 +75,9 @@
   "/var/lib/texmf/web2c/pdftex/pdflatex.fmt" 1793487534 3641722 d7c00ed85c559bf9a921171d95192b13 ""
   "architecture.pdf" 1797026402.99358 398670 4ef455af05be8a7382f5a9a8186982af ""
   "demo.png" 1797026376.66511 1389417 599f1ecc90650aaa14dfeea12368c225 ""
-  "mockup.aux" 1797026487.02517 280 152afeb2fb71cc5e1310b66d1e62c132 "pdflatex"
-  "mockup.out" 1797026486.95274 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "mockup.tex" 1797026486.28475 2195 4efac05d720e3328d1e84a4ca69a1ebb ""
+  "mockup.aux" 1797027397.29413 280 8e90ecfd665d8850e13632c0dafd7310 "pdflatex"
+  "mockup.out" 1797027397.2232 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "mockup.tex" 1797027396.49946 2193 38d1884ca42e0e9b85d16c06a9ea0a08 ""
   (generated)
   "mockup.aux"
   "mockup.log"
